@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width">
+    <title>SKINCAREPRODUCTS</title>
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            
+            
+        }
+
+        body{
+            height: 100vh;   
+            background-color:aliceblue;
+        }
+
+        .card{
+            background-color: white;
+            padding: 30px;
+            text-align: center;
+            width: 300px;
+            margin-left: 150px;   
+            margin-top: 100px;   
+        }
+        .card:hover{
+            background-color:floralwhite;
+            transform:scale(1.5,1.5);
+        }
+        @media screen and (max-width: 780px){
+            .container{
+                grid-template-columns: 1fr 1fr 1fr;
+            }
+        }
+        @media screen and(max-width: 680px) {
+            .card{
+                display: flex;
+                align-items:center;
+                justify-content:space-around;
+            }
+            
+        }
+            
+        
+
+        .container{
+            display: grid;
+            grid-template-columns:1fr 1fr 1fr;
+            gap: 20px;
+        }
+
+        img{
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            margin-bottom: 15px;
+        }
+
+        h1{
+            margin-bottom: 10px;
+        }
+
+        p{
+            margin-bottom: 8px;
+        }
+    </style>
+</head>
+
+<body>
+<div class="container">
+
+    <div class="card">
+        <img src="moisturizer.jpg" alt="image">
+        <h1>Moisturizer</h1>
+        <p>exclusive for winter season</p>
+        <p>1000/-</p>
+    </div>
+
+    <div class="card">
+        <img src="serum.jpg" alt="image">
+        <h1>Face serum</h1>
+        <p>Used for sensitive acne prone skin</p>
+        <p>6200/-</p>
+    </div>
+
+    <div class="card">
+        <img src="suncreen.jpg" alt="image">
+        <h1>Sunscreen</h1>
+        <p>with 50++++++ SPF</p>
+        <p>7800/-</p>
+    </div>
+
+    <div class="card">
+        <img src="1.png" alt="image">
+        <h1>Toner</h1>
+        <p>Helps to keep the skin shiny and provides glass like finish</p>
+        <p>5000/-</p>
+    </div>
+
+    <div class="card">
+        <img src="moisturizer.jpg" alt="image">
+        <h1>Moisturizer</h1>
+        <p>exclusive for winter season</p>
+        <p>1000/-</p>
+    </div>
+
+    <div class="card">
+        <img src="suncreen.jpg" alt="image">
+        <h1>Sunscreen</h1>
+        <p>with 50++++++ SPF</p>
+        <p>100/-</p>
+    </div>
+
+    <div class="card">
+        <img src="lipstick.jpg" alt="image">
+        <h1>Toner</h1>
+        <p>Helps to keep the skin shiny and provides glass like finish</p>
+        <p>5000/-</p>
+    </div>
+
+    <div class="card">
+        <img src="cream.jpg" alt="image">
+        <h1>Moisturizer</h1>
+        <p>exclusive for winter season</p>
+        <p>1000/-</p>
+    </div>
+
+    <div class="card">
+        <img src="summerfridays.jpg" alt="image">
+        <h1>Sunscreen</h1>
+        <p>with 50++++++ SPF</p>
+        <p>100/-</p>
+</div>
+</body>
+</html>
